@@ -1,0 +1,38 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/app/static/react/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases and SQLite sidecars
+*.sqlite3
+*.sqlite
+*.db
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+
+# Local secrets: only commit the safe template
+.env
+.env.*
+!.env.example
+
+# Local/editor operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# No root package manifest exists; frontend dependencies are in frontend/
+/package-lock.json
+

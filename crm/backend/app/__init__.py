@@ -1,0 +1,2 @@
+"""MiniCRM application package."""
+
